@@ -1,0 +1,16 @@
+project_id = "sixth-sense-ai"
+
+[functions.elevenlabs-signed-url]
+verify_jwt = false
+
+[functions.ai-tag-post]
+verify_jwt = false
+
+[functions.batch-ai-tag-posts]
+verify_jwt = false
+
+[functions.personalized-feed]
+verify_jwt = false
+
+[functions.moderate-content]
+verify_jwt = false
